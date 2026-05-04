@@ -1,17 +1,17 @@
-# 🌤 Skywatcher — Weather App
+#  Skywatcher — Weather App
 
 A production-grade React weather application built with Vite.
 
 ## Features
 
-- 🔍 Search by **city name**, **zip/postal code**, **GPS coordinates**, or **landmarks**
-- 📍 **Geolocation** support — get weather for your current position
-- 🌡️ **Current weather** with temperature, humidity, wind, visibility, pressure, sunrise/sunset
-- 📅 **5-Day Forecast** with daily high/low, precipitation chance, and weather icons
-- 🔄 Toggle between **°C and °F**
-- ⚠️ **Graceful error handling** for invalid locations, network issues, and API errors
-- 💀 **Loading skeletons** for smooth UX
-- 📱 **Responsive** for desktop and mobile
+-  Search by **city name**, **zip/postal code**, **GPS coordinates**, or **landmarks**
+-  **Geolocation** support — get weather for your current position
+-  **Current weather** with temperature, humidity, wind, visibility, pressure, sunrise/sunset
+-  **5-Day Forecast** with daily high/low, precipitation chance, and weather icons
+-  Toggle between **°C and °F**
+-  **Graceful error handling** for invalid locations, network issues, and API errors
+-  **Loading skeletons** for smooth UX
+-  **Responsive** for desktop and mobile
 
 ## Setup
 
